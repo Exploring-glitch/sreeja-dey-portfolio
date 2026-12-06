@@ -21,7 +21,7 @@ export default function Hero() {
             </p>
 
             <h1 className="mt-6 max-w-xl text-balance text-4xl leading-[1.05] font-semibold tracking-tight text-ink sm:text-[3.4rem]">
-              Hi, I&apos;m <span className="text-accent">Sreeja Dey.</span>
+              Hi, I&apos;m <span className="text-accent">Sreeja.</span>
             </h1>
             <p className="mt-3 max-w-xl text-balance text-xl leading-snug text-ink sm:text-2xl">
               I&apos;m a developer who enjoys turning ideas into useful digital
